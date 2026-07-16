@@ -1,0 +1,48 @@
+<svg width="800" height="300" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+    
+    <!-- Neon Orange Glow (Liquid Base) -->
+    <radialGradient id="glow-orange" cx="30%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ff5e00" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ff5e00" stop-opacity="0"/>
+    </radialGradient>
+    
+    <radialGradient id="glow-cyan" cx="80%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#00d4aa" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#00d4aa" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Liquid Glass Gradient -->
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255, 255, 255, 0.12)"/>
+      <stop offset="50%" stop-color="rgba(255, 255, 255, 0.02)"/>
+      <stop offset="100%" stop-color="rgba(255, 255, 255, 0.05)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Black Base -->
+  <rect width="800" height="300" fill="url(#bg)"/>
+  
+  <!-- Glowing Liquid Orbs -->
+  <circle cx="200" cy="150" r="200" fill="url(#glow-orange)"/>
+  <circle cx="700" cy="200" r="250" fill="url(#glow-cyan)"/>
+  <circle cx="450" cy="0" r="150" fill="url(#glow-orange)"/>
+
+  <!-- Glassmorphism Card -->
+  <g transform="translate(60, 50)">
+    <rect width="680" height="200" rx="20" fill="url(#glass)" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+    
+    <text x="60" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Kevin Kuck</text>
+    <text x="60" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#ff7a29">IT Systems Engineer · AI Agent Architect</text>
+    
+    <!-- Accent Line -->
+    <rect x="60" y="145" width="40" height="3" fill="#00d4aa" rx="1.5"/>
+
+    <text x="60" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="400" fill="#b0b0b0">Building zero-framework AI ecosystems & orchestrating critical IT infrastructures.</text>
+  </g>
+</svg>
