@@ -32,8 +32,8 @@
 
 | Portfolio | Link |
 |---|---|
-| 🚀 AI & Architecture | [kkeey92.github.io/CV_KKEEY](https://kkeey92.github.io/CV_KKEEY/) |
-| 🛡 Enterprise IT & IAM | [kkeey92.github.io/CV_IT_KKEEY](https://kkeey92.github.io/CV_IT_KKEEY/) |
+| 🚀 AI & Architecture | [kkeey.dev](https://kkeey.dev/) |
+| 🛡 Enterprise IT & IAM | [it.kkeey.dev](https://it.kkeey.dev/) |
 | 💼 LinkedIn | [linkedin.com/in/kevin-kuck-it](https://www.linkedin.com/in/kevin-kuck-it/) |
 
 ---
@@ -125,6 +125,6 @@ Cisco · Microsoft · ITIL · LinkedIn Learning · Google Cloud
 ## 📬 Contact
 
 [LinkedIn → linkedin.com/in/kevin-kuck-it](https://www.linkedin.com/in/kevin-kuck-it)  
-[Email → kuck_kevin@icloud.com](mailto:kuck_kevin@icloud.com)
+[Email → hello@kkeey.dev](mailto:hello@kkeey.dev)
 
 <div align="center"><sub>© 2026 Kevin Kuck</sub></div>
