@@ -2,7 +2,7 @@
 
 # Kevin Kuck (KKEEY)
 
-### AI Solutions Engineer · IAM Administrator · IT Systems Engineer
+### IT Systems Engineering · Identity & Access Management · AI Agent Architecture
 
 <img src="https://img.shields.io/badge/AI_Solutions_Engineer-7C3AED?style=for-the-badge" alt="AI Solutions Engineer"/>
 <img src="https://img.shields.io/badge/IAM_Administrator-01696f?style=for-the-badge" alt="IAM Administrator"/>
@@ -15,57 +15,36 @@
 
 ---
 
-## 🟢 Available for Opportunities
+## Engineering portfolio
 
-| Role | Status |
-|---|---|
-| AI Solutions Engineer | ✅ Available |
-| IAM Administrator | ✅ Available |
-| IT Systems Engineer | ✅ Available |
-| AI Automation Specialist | ✅ Available |
+[**Developer Pass 3.0**](https://kkeey.dev/developer-pass.html) · [Project timeline](https://kkeey.dev/developer-pass.html#chronology) · [IT & IAM](https://it.kkeey.dev/) · [LinkedIn](https://www.linkedin.com/in/kevin-kuck-it/)
 
-📍 Germany
+I build local-first tools for working with AI agents. My focus is on how a system decides which context it may use, how it checks a version, and how someone else can reproduce the result.
 
----
+**KKI** stands for **Künstliche Kollektivintelligenz** (Artificial Collective Intelligence). I design the architecture and review the results. I use AI assistants for implementation and testing.
 
-## 🗂 Portfolio
+My background spans more than 14 years in retail and IT. At Johanniter Bundes-IT, I worked in IT support and systems administration from December 2025 to May 2026, including identity and access management with Active Directory and Microsoft Entra ID.
 
-| Portfolio | Link |
-|---|---|
-| 🚀 AI & Architecture | [kkeey.dev](https://kkeey.dev/) |
-| 🛡 Enterprise IT & IAM | [it.kkeey.dev](https://it.kkeey.dev/) |
-| 💼 LinkedIn | [linkedin.com/in/kevin-kuck-it](https://www.linkedin.com/in/kevin-kuck-it/) |
+Based in Butzbach, Germany · Open to remote and hybrid roles in the Frankfurt area · German and English
 
----
+## Public engineering evidence
 
-## 👋 About
+**[Context Bridge Core](https://github.com/KKEEY92/context-bridge-core)** verifies signatures and versions before project context is used. The Apache-2.0 release includes a reproducible demo with 17 synthetic audit events. The test suite for this release passed all 78 tests.
 
-I design and build **autonomous AI companions** — believable, emotionally aware voice & chat
-agents with persistent memory — and the **audio/DSP** tooling around them. From the cognitive
-core (persona frameworks, memory RAG) down to deployment (LiveKit, Google Cloud Run, Docker).
-
-In my day job I administrate **Enterprise IT & IAM** (Active Directory, Microsoft Entra ID, Citrix,
-Microsoft 365) in a KRITIS-adjacent environment, bridging the gap between classical IT infrastructure
-and modern AI systems engineering.
-
-- 🏢 Bundes-IT @ **Johanniter-Unfall-Hilfe e.V.** · 📍 Butzbach, Germany
-- 🧠 AI Focus: **real-time voice AI**, LLM agent architecture, prompt/persona engineering, audio mastering
-- 🛡 IT Focus: **IAM**, Active Directory, Microsoft Entra ID, PowerShell automation, ITIL support
-
----
+[Release v0.1.0](https://github.com/KKEEY92/context-bridge-core/releases/tag/v0.1.0) · [Source at e22bfb3](https://github.com/KKEEY92/context-bridge-core/tree/e22bfb3b2835daaf64889fa95fbad32fbc2adb08) · [CI run](https://github.com/KKEEY92/context-bridge-core/actions/runs/49111179129)
 
 ## 🚀 Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Claire v2.5** 🔒 | Realtime Voice AI Agent — EmotionEngine, circadian rhythm, persistent Drive-RAG memory | Python · LiveKit · Gemini Native Audio · Docker |
-| **AuraTone AI** 🔒 | KI-gestütztes Audio-Mastering & DJ-Platform (End-to-End Architecture Showcase) | React · TypeScript · Gemini · Vertex AI |
-| **AI Virtual Calling** | Conversational AI phone agent with dialog systems | Python · Gemini · LiveKit |
-| **KKI Frameworks** 🔒 | 8 reusable architecture blueprints (Persona OS, Memory OS, Voice Pipeline …) | Python · Markdown |
-| **[ROB-AI](https://github.com/KKEEY92/ROB-AI)** | Music analysis & harmonic-mixing engine | Python |
-| **[Gemini Native Audio Sandbox](https://github.com/KKEEY92/Gemini-Native-Audio-Function-Call-Sandbox)** | Live audio + function-calling playground | React · Gemini |
+| [ContextNexus](https://kkeey.dev/index.html#engineering-contextnexus) | Local knowledge graph with separate decisions for indexing and model access | TypeScript · React |
+| [Developer Pass 3.0](https://kkeey.dev/developer-pass.html#method) | Reconciles project records across tools and merges overlapping activity intervals. Conversation text stays local. | Python · JavaScript |
+| [Job-Scout](https://kkeey.dev/index.html#engineering-job-scout) | AWS Lambda pilot for public job retrieval. Application records stay local. | Python · AWS Lambda |
+| [Claire V2](https://kkeey.dev/index.html#engineering-claire-v2) | Code review of streaming text processing in a real-time voice agent | Python · LiveKit |
+| [AuraTone AI](https://kkeey.dev/index.html#engineering-auratone) | Audio processing and harmonic mixing | React · TypeScript |
+| [KKI Systemzentrale](https://kkeey.dev/index.html#engineering-systemzentrale) | Resource monitoring and application profiles on macOS | Swift · macOS |
 
-<sub>🔒 = private repo (proprietary). Details/demo on request.</sub>
+[More projects](https://kkeey.dev/#projects) · [GitHub](https://github.com/KKEEY92) · [GitLab](https://gitlab.com/KKEEY92)
 
 ---
 
@@ -103,28 +82,15 @@ and modern AI systems engineering.
 
 ---
 
-## 🏅 Certifications
+## Professional development
 
-Cisco · Microsoft · ITIL · LinkedIn Learning · Google Cloud
-
-[View all certifications on LinkedIn →](https://www.linkedin.com/in/kevin-kuck-it/details/certifications/)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=KKEEY92&show_icons=true&hide=stars&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KKEEY92&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150"/>
-
-</div>
+[Courses and credentials on LinkedIn](https://www.linkedin.com/in/kevin-kuck-it/details/certifications/)
 
 ---
 
 ## 📬 Contact
 
-[LinkedIn → linkedin.com/in/kevin-kuck-it](https://www.linkedin.com/in/kevin-kuck-it)  
+[LinkedIn → linkedin.com/in/kevin-kuck-it](https://www.linkedin.com/in/kevin-kuck-it)
 [Email → hello@kkeey.dev](mailto:hello@kkeey.dev)
 
 <div align="center"><sub>© 2026 Kevin Kuck</sub></div>
