@@ -23,9 +23,11 @@ I build local-first tools for working with AI agents. My focus is on how a syste
 
 **KKI** stands for **Künstliche Kollektivintelligenz** (Artificial Collective Intelligence). I design the architecture and review the results. I use AI assistants for implementation and testing.
 
-My background spans more than 14 years in retail and IT. At Johanniter Bundes-IT, I worked in IT support and systems administration from December 2025 to May 2026, including identity and access management with Active Directory and Microsoft Entra ID.
+I spent over 14 years at BAUHAUS, moving from retail sales into inventory management and on-site IT support. At Johanniter Bundes-IT (December 2025 to May 2026), I managed Active Directory accounts and access rights, supported Exchange and Citrix, and coordinated Windows 11 migrations with regional teams.
 
-Based in Butzbach, Germany · Open to remote and hybrid roles in the Frankfurt area · German and English
+Based in Butzbach, Germany · Seeking a permanent, full-time IT role · Remote or hybrid in the Frankfurt area
+
+**Languages** · German (native) · English (basic proficiency, stronger in reading and listening than speaking)
 
 ## Public engineering evidence
 
@@ -83,6 +85,8 @@ Based in Butzbach, Germany · Open to remote and hybrid roles in the Frankfurt a
 ---
 
 ## Professional development
+
+I have completed training in Microsoft Entra ID and Microsoft 365. My [Pearson course series on Coursera](https://www.coursera.org/verify/specialization/BYRFH6PPKM96) covered all ten units of exam preparation for Cisco CCST IT Support (100-140).
 
 [Courses and credentials on LinkedIn](https://www.linkedin.com/in/kevin-kuck-it/details/certifications/)
 
